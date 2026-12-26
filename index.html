@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Currículo de desenvolvedor Full Stack Júnior com conhecimentos em HTML, CSS e JavaScript."
+    />
+    <title>Adryan Brayan Lopes de Oliveira | Desenvolvedor Full Stack Júnior</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">currículo<span>.</span></a>
+      <nav class="navigation" id="navigation" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+      </nav>
+      <button class="print-button" id="print-button" type="button">
+        <span aria-hidden="true">↓</span>
+        <span class="print-label">Salvar em PDF</span>
+        <span class="print-label-short">PDF</span>
+      </button>
+      <button
+        class="menu-button"
+        id="menu-button"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> DISPONÍVEL PARA OPORTUNIDADES</p>
+          <h1>Olá, eu sou<br /><span data-editable="profile-name">Adryan Brayan Lopes de Oliveira.</span></h1>
+          <p class="hero-role">Desenvolvedor <strong data-editable="profile-role">Full Stack Júnior</strong></p>
+          <p class="hero-intro" data-editable="profile-intro">
+            Estou construindo minha carreira em tecnologia e tenho conhecimentos em HTML, CSS e
+            JavaScript. Busco minha primeira oportunidade para aprender, colaborar e criar
+            experiências digitais úteis.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="mailto:edryagg@gmail.com">Vamos conversar <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#sobre">Conheça meu perfil <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="contact-line">
+            <a data-editable="profile-email" href="mailto:edryagg@gmail.com">edryagg@gmail.com</a>
+            <span class="contact-divider"></span>
+            <a data-editable="profile-phone" href="tel:+553191822074">+55 (31) 91822074</a>
+            <span class="contact-divider"></span>
+            <a data-editable="profile-whatsapp" href="https://wa.me/553191822074" target="_blank" rel="noopener noreferrer">WHATSAPP</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top">
+              <i></i><i></i><i></i>
+              <span>developer.js</span>
+            </div>
+            <div class="code-content" id="code-content">
+              <p><span class="code-purple">const</span> dev = {</p>
+              <p class="code-indent"><span class="code-blue">curioso</span>: <span class="code-green">true</span>,</p>
+              <p class="code-indent"><span class="code-blue">criativo</span>: <span class="code-green">true</span>,</p>
+              <p class="code-indent"><span class="code-blue">emEvolucao</span>: <span class="code-green">true</span></p>
+              <p>};</p>
+              <p class="code-last"><span class="code-purple">return</span> dev;</p>
+            </div>
+          </div>
+          <div class="floating-tag tag-html">&lt;html&gt;</div>
+          <div class="floating-tag tag-css">#css</div>
+          <div class="floating-tag tag-js">JS <span>✳</span></div>
+          <div class="art-caption">transformando ideias em código<span>.</span></div>
+        </div>
+        <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção Sobre">↓</a>
+      </section>
+
+      <section class="content-section section-shell" id="sobre">
+        <div class="section-heading">
+          <p class="eyebrow">01 / UM POUCO SOBRE MIM</p>
+          <h2>Em constante<br /><span data-editable="about-heading">aprendizado.</span></h2>
+        </div>
+        <div class="section-content about-content">
+          <p data-editable="about-paragraph-1">
+            Sou uma pessoa curiosa, dedicada e motivada a crescer na área de desenvolvimento web.
+            Tenho estudado tecnologias de front-end e quero ampliar meus conhecimentos para atuar
+            também no back-end.
+          </p>
+          <p data-editable="about-paragraph-2">
+            Valorizo a colaboração, a comunicação clara e a oportunidade de aprender com desafios
+            reais. Estou em busca da minha primeira experiência profissional em tecnologia.
+          </p>
+          <div class="traits">
+            <span data-editable="trait-1">Aprendizado contínuo</span>
+            <span data-editable="trait-2">Trabalho em equipe</span>
+            <span data-editable="trait-3">Resolução de problemas</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section skills-section section-shell" id="habilidades">
+        <div class="section-heading">
+          <p class="eyebrow">02 / CAIXA DE FERRAMENTAS</p>
+          <h2>Habilidades &amp;<br /><span data-editable="skills-heading">tecnologias.</span></h2>
+        </div>
+        <div class="section-content">
+          <p class="section-lead" data-editable="skills-intro">Tecnologias que estudo e pratico no desenvolvimento web.</p>
+          <div class="skill-list">
+            <article class="skill-card">
+              <span class="skill-number">01</span>
+              <div class="skill-icon html-icon">&lt;/&gt;</div>
+              <h3 data-editable="skill-html-title">HTML5</h3>
+              <p data-editable="skill-html-description">Estruturação semântica de páginas web.</p>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">02</span>
+              <div class="skill-icon css-icon">#</div>
+              <h3 data-editable="skill-css-title">CSS3</h3>
+              <p data-editable="skill-css-description">Estilização, layouts responsivos e interfaces.</p>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">03</span>
+              <div class="skill-icon js-icon">JS</div>
+              <h3 data-editable="skill-js-title">JavaScript</h3>
+              <p data-editable="skill-js-description">Interatividade e fundamentos de programação.</p>
+            </article>
+          </div>
+          <p class="skills-note"><span aria-hidden="true">↗</span> Em desenvolvimento: conhecimentos para atuação Full Stack.</p>
+        </div>
+      </section>
+
+      <section class="content-section experience-section section-shell" id="experiencia">
+        <div class="section-heading">
+          <p class="eyebrow">03 / TRAJETÓRIA</p>
+          <h2>Experiência<br /><span data-editable="experience-heading">profissional.</span></h2>
+        </div>
+        <div class="section-content experience-content">
+          <div class="timeline-marker"><span></span></div>
+          <div>
+            <p class="experience-status">PRÓXIMO CAPÍTULO</p>
+            <h3 data-editable="experience-title">Em busca da primeira oportunidade</h3>
+            <p data-editable="experience-description">
+              Quero iniciar minha trajetória profissional em desenvolvimento web, contribuindo
+              com dedicação enquanto continuo aprendendo e evoluindo com a equipe.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section education-section section-shell" id="formacao">
+        <div class="section-heading">
+          <p class="eyebrow">04 / FORMAÇÃO</p>
+          <h2>Aprender faz<br /><span data-editable="education-heading">parte do caminho.</span></h2>
+        </div>
+        <div class="section-content education-content">
+          <div class="education-item">
+            <div class="education-year">ATUAL</div>
+            <div>
+              <h3 data-editable="education-current-title">Estudos em desenvolvimento web</h3>
+              <p data-editable="education-current-description">HTML, CSS e JavaScript</p>
+              <span data-editable="education-current-period">Inclua aqui cursos, instituição e período.</span>
+            </div>
+          </div>
+          <div class="education-item">
+            <div class="education-year">FORMAÇÃO</div>
+            <div>
+              <h3 data-editable="education-title">Sua formação acadêmica</h3>
+              <p data-editable="education-description">Nome do curso · Instituição</p>
+              <span data-editable="education-period">Adicione o período ou a previsão de conclusão.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing section-shell">
+        <p class="eyebrow" data-editable="closing-eyebrow">VAMOS CONSTRUIR ALGO JUNTOS?</p>
+        <h2>Uma boa conversa<br />pode ser o <span data-editable="closing-heading">começo.</span></h2>
+        <a class="primary-button" href="https://wa.me/553191822074" target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <section class="rating-section section-shell" aria-labelledby="rating-title">
+      <p class="eyebrow">SUA OPINIÃO</p>
+      <h2 id="rating-title">Que nota você daria?</h2>
+      <p class="rating-description">Escolha de 0 a 5 estrelas.</p>
+      <fieldset class="rating-options" id="rating-options">
+        <legend class="visually-hidden">Avalie este currículo de zero a cinco estrelas</legend>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="0" />
+          <span class="rating-symbol">0</span>
+          <span class="visually-hidden">0 estrelas</span>
+        </label>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="1" />
+          <span class="rating-symbol" aria-hidden="true">★</span>
+          <span class="visually-hidden">1 estrela</span>
+        </label>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="2" />
+          <span class="rating-symbol" aria-hidden="true">★</span>
+          <span class="visually-hidden">2 estrelas</span>
+        </label>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="3" />
+          <span class="rating-symbol" aria-hidden="true">★</span>
+          <span class="visually-hidden">3 estrelas</span>
+        </label>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="4" />
+          <span class="rating-symbol" aria-hidden="true">★</span>
+          <span class="visually-hidden">4 estrelas</span>
+        </label>
+        <label class="rating-option">
+          <input type="radio" name="rating" value="5" />
+          <span class="rating-symbol" aria-hidden="true">★</span>
+          <span class="visually-hidden">5 estrelas</span>
+        </label>
+      </fieldset>
+      <p class="rating-feedback" id="rating-feedback" aria-live="polite"></p>
+      <p class="rating-note">A avaliação fica apenas nesta página; ela não é enviada.</p>
+    </section>
+
+    <footer class="footer section-shell">
+      <a class="brand" href="#inicio">currículo<span>.</span></a>
+      <p>Feito com dedicação e vontade de aprender.</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </footer>
+  </body>
+</html>
